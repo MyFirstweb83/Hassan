@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hjem</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="favicon.ico" />
+    <style>
+      body {
+        background-color: rgb(116, 117, 136);
+        background-image: url(Pic/ELBil.png);
+        background-size: 60%;
+        background-position: center 30px;
+        background-repeat: no-repeat;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img class="logo-img" src="images/Globe.png" alt="" />TEKVIEW AS
+      </a>
+      <button
+        class="nav-toggle"
+        aria-label="Meny"
+        aria-controls="primnav"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primnav" class="nav">
+        <ul>
+          <!-- <li><a href="Hjem.html">Hjem</a></li> -->
+          <li><a href="Om oss.html">Om oss</a></li>
+          <li><a href="Prosjekter.html">Prosjekter</a></li>
+          <li><a href="Kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="clock-container">
+        <span id="klokke" aria-live="polite"></span>
+      </div>
+    </header>
+    <div class="center-container">
+      <h1>Our Services</h1>
+    </div>
+    <section class="grid">
+      <article class="card kort1">
+        <img src="Pic/SysDesign.png" alt="" />
+        <h3>Elct System design</h3>
+        <!-- <p>kort beskrivlse..</p> -->
+      </article>
+      <article class="card kort2">
+        <img src="Pic/MotorDrive.png" alt="" />
+        <h3>Motor Drive design</h3>
+        <!-- <p>kort beskrivlse..</p> -->
+      </article>
+      <article class="card kort3">
+        <img src="Pic/PCBdesign.png" alt="" />
+        <h3>PCB Design & Layout</h3>
+        <!-- <p>kort beskrivlse..</p> -->
+      </article>
+      <article class="card kort4">
+        <img src="Pic/Prototyping.png" alt="" />
+        <h3>Rapid Prototyping</h3>
+        <!-- <p>kort beskrivlse..</p> -->
+      </article>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

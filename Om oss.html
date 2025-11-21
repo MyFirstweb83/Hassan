@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om oss</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="favicon.ico" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img class="logo-img" src="images/Globe.png" alt="" />TEKVIEW AS</a
+      >
+      <button
+        class="nav-toggle"
+        aria-label="Meny"
+        aria-controls="primnav"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primnav" class="nav">
+        <ul>
+          <li><a href="Hjem.html">Hjem</a></li>
+          <!-- <li><a href="Om oss.html">Om oss</a></li> -->
+          <li><a href="Prosjekter.html">Prosjekter</a></li>
+          <li><a href="Kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div style="display: flex; gap: 12px; align-items: center">
+        <span id="klokke" aria-live="polite"></span>
+      </div>
+    </header>
+    <h2>Om OSS</h2>
+    <section class="grid">
+      <article class="card">
+        <img src="Pic/Vision.png" alt="VISJON" />
+        <button id="btnVision"><h3>VISJON</h3></button>
+      </article>
+      <article class="card">
+        <img src="Pic/Mision.png" alt="Mision" />
+        <button id="btnMission"><h3>Misjon</h3></button>
+      </article>
+    </section>
+
+    <div id="contentMission" style="display: none; margin-top: 1em">
+      <p>
+        Å styrke våre kunder ved å levere smarte, skreddersydde elektroniske
+        løsninger, med fokus på raskere utvikling, kostnadsoptimalisering og høy
+        kvalitet — med et sterkt engasjement for innovasjon og effektiv
+        prosjektledelse.
+      </p>
+    </div>
+
+    <div id="contentVision" style="display: none; margin-top: 1em">
+      <p>
+        Å bli den ledende teknologipartneren innen avansert design og utvikling
+        av elektroniske systemer, drevet av innovasjon, kvalitet og
+        pålitelighet, og dermed muliggjøre for gründere og produsenter å
+        realisere sine ambisjoner.
+      </p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
